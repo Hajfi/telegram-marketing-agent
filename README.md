@@ -87,7 +87,6 @@ docker-compose.yml
 .env.example          # template for secrets + business profile (copy to .env)
 .gitignore
 README.md / README.cs.md
-BACKLOG.md            # ideas backlog
 data/menu.md          # MENU — the source of truth for items
 agents/
   Dockerfile
