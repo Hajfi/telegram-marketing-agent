@@ -206,9 +206,8 @@ The bot additionally runs `/notify` + `/health` on port 8080 (called by cron fro
 
 If this project is useful to you, you can support it:
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow)](https://www.buymeacoffee.com/YOUR-USERNAME)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow)](https://www.buymeacoffee.com/Hajfi)
 
-> Replace `YOUR-USERNAME` (here and in `.github/FUNDING.yml`) with your Buy Me a Coffee handle.
 
 ---
 
