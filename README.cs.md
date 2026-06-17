@@ -206,7 +206,7 @@ Bot navíc běží `/notify` + `/health` na portu 8080 (volá ho cron z agents s
 
 Pokud je vám projekt užitečný, můžete ho podpořit:
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow)](https://www.buymeacoffee.com/YOUR-USERNAME)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow)](https://www.buymeacoffee.com/Hajfi)
 
 > Nahraďte `YOUR-USERNAME` (zde i v `.github/FUNDING.yml`) svým Buy Me a Coffee jménem.
 
