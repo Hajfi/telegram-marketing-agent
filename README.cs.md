@@ -87,7 +87,6 @@ docker-compose.yml
 .env.example          # šablona tajných klíčů + profilu podniku (zkopírovat na .env)
 .gitignore
 README.md / README.cs.md
-BACKLOG.md            # backlog nápadů
 data/menu.md          # MENU — zdroj pravdy pro položky
 agents/
   Dockerfile
@@ -153,7 +152,7 @@ Pro hosty s přístupem do terminálu je přibalený `deploy.sh`.
 | `/ads` | Knihovna reklam (úpravy, data, archiv) |
 | `/log` | Posledních 5 vygenerovaných příspěvků |
 
-M�žete také poslat volný text se zadáním („Napiš příspěvek o našem novém letním nápoji") nebo **fotku** (otaguje se a uloží do knihovny).
+M�žete také poslat volný text se zadáním („Napiš příspěvek o našem novém letním nápoji") nebo **fotku** (otaguje se a uloží do knihovny).
 
 ---
 
