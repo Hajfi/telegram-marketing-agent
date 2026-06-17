@@ -1,0 +1,61 @@
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: marketing_redis
+    restart: unless-stopped
+    command: redis-server --appendonly yes
+    volumes:
+      - redis_data:/data
+
+  agents:
+    build: ./agents
+    container_name: marketing_agents
+    restart: unless-stopped
+    depends_on:
+      - redis
+    volumes:
+      - ./data:/app/data
+      - photos_data:/app/data/photos
+    environment:
+      - ANTHROPIC_API_KEY
+      - REDIS_URL
+      - CONTENT_LANGUAGE
+      - LONGTERM_MODEL
+      - STRATEGIC_MODEL
+      - EXECUTION_MODEL
+      - AD_MODEL
+      - DAILY_POST_HOUR
+      - TELEGRAM_BOT_INTERNAL_URL
+      - TELEGRAM_ALLOWED_USER_IDS
+      - BUSINESS_NAME
+      - BUSINESS_DESCRIPTION
+      - BUSINESS_TARGET_AUDIENCE
+      - BUSINESS_TONE
+      - BUSINESS_SOCIAL_PLATFORMS
+      - BUSINESS_LOCATION
+      - BUSINESS_OPENING_HOURS_WEEKDAYS
+      - BUSINESS_OPENING_HOURS_WEEKEND
+      - BUSINESS_OPENING_HOURS_HOLIDAYS
+      - BUSINESS_HOLIDAY_HOURS_SAME_AS
+      - BUSINESS_MENU_HIGHLIGHTS
+      - BUSINESS_PARTNERS
+
+  telegram-bot:
+    build: ./telegram-bot
+    container_name: marketing_telegram
+    restart: unless-stopped
+    depends_on:
+      - agents
+      - redis
+    volumes:
+      - photos_data:/app/data/photos
+    environment:
+      - TELEGRAM_BOT_TOKEN
+      - TELEGRAM_ALLOWED_USER_IDS
+      - AGENTS_INTERNAL_URL
+      - REDIS_URL
+      - PHOTO_DIR
+
+volumes:
+  redis_data:
+  photos_data:
